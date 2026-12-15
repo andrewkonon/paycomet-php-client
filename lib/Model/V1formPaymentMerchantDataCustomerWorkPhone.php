@@ -178,7 +178,7 @@ class V1formPaymentMerchantDataCustomerWorkPhone implements ModelInterface, Arra
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['cc'] = isset($data['cc']) ? $data['cc'] : null;
         $this->container['subscriber'] = isset($data['subscriber']) ? $data['subscriber'] : null;

@@ -213,7 +213,7 @@ class V1formPaymentMerchantDataMerchantRiskIndicator implements ModelInterface, 
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['delivery_email_address'] = isset($data['delivery_email_address']) ? $data['delivery_email_address'] : null;
         $this->container['delivery_timeframe'] = isset($data['delivery_timeframe']) ? $data['delivery_timeframe'] : null;

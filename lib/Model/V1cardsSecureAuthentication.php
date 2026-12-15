@@ -208,7 +208,7 @@ class V1cardsSecureAuthentication implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['cavv'] = isset($data['cavv']) ? $data['cavv'] : null;
         $this->container['txid'] = isset($data['txid']) ? $data['txid'] : null;

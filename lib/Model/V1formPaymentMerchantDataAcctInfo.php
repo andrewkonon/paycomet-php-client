@@ -248,7 +248,7 @@ class V1formPaymentMerchantDataAcctInfo implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['ch_acc_age_ind'] = isset($data['ch_acc_age_ind']) ? $data['ch_acc_age_ind'] : null;
         $this->container['ch_acc_change'] = isset($data['ch_acc_change']) ? $data['ch_acc_change'] : null;

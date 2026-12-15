@@ -182,7 +182,7 @@ class V1marketplacesplittransferSubmerchant implements ModelInterface, ArrayAcce
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['split_id'] = isset($data['split_id']) ? $data['split_id'] : null;
         $this->container['amount'] = isset($data['amount']) ? $data['amount'] : null;

@@ -182,7 +182,7 @@ class InlineResponse20033 implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['operation_result'] = isset($data['operation_result']) ? $data['operation_result'] : null;
         $this->container['operation_order'] = isset($data['operation_order']) ? $data['operation_order'] : null;

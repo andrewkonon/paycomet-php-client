@@ -228,7 +228,7 @@ class V1paymentspreauthPaymentMerchantData implements ModelInterface, ArrayAcces
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['customer'] = isset($data['customer']) ? $data['customer'] : null;
         $this->container['shipping'] = isset($data['shipping']) ? $data['shipping'] : null;

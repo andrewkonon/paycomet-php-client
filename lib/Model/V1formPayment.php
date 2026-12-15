@@ -263,7 +263,7 @@ class V1formPayment implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['terminal'] = isset($data['terminal']) ? $data['terminal'] : null;
         $this->container['methods'] = isset($data['methods']) ? $data['methods'] : null;

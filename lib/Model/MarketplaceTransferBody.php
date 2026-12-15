@@ -177,7 +177,7 @@ class MarketplaceTransferBody implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['submerchant'] = isset($data['submerchant']) ? $data['submerchant'] : null;
         $this->container['payment'] = isset($data['payment']) ? $data['payment'] : null;

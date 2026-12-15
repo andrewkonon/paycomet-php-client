@@ -203,7 +203,7 @@ class V1formPaymentMerchantDataShipping implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['ship_addr_city'] = isset($data['ship_addr_city']) ? $data['ship_addr_city'] : null;
         $this->container['ship_addr_country'] = isset($data['ship_addr_country']) ? $data['ship_addr_country'] : null;

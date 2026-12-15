@@ -202,7 +202,7 @@ class V1formPaymentMerchantDataBilling implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['bill_addr_city'] = isset($data['bill_addr_city']) ? $data['bill_addr_city'] : null;
         $this->container['bill_addr_country'] = isset($data['bill_addr_country']) ? $data['bill_addr_country'] : null;

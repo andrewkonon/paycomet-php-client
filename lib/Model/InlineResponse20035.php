@@ -177,7 +177,7 @@ class InlineResponse20035 implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['error_code'] = isset($data['error_code']) ? $data['error_code'] : null;
         $this->container['ivr_response'] = isset($data['ivr_response']) ? $data['ivr_response'] : null;

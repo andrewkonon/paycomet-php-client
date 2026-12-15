@@ -187,7 +187,7 @@ class V1subscriptionorderinfoPayment implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['terminal'] = isset($data['terminal']) ? $data['terminal'] : null;
         $this->container['method_id'] = isset($data['method_id']) ? $data['method_id'] : null;

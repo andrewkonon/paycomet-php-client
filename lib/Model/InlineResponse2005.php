@@ -187,7 +187,7 @@ class InlineResponse2005 implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['id_user'] = isset($data['id_user']) ? $data['id_user'] : null;
         $this->container['token_user'] = isset($data['token_user']) ? $data['token_user'] : null;

@@ -183,7 +183,7 @@ class V1formPaymentMerchantDataThreeDSRequestorAuthenticationInfo implements Mod
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['three_ds_req_auth_data'] = isset($data['three_ds_req_auth_data']) ? $data['three_ds_req_auth_data'] : null;
         $this->container['three_ds_req_auth_method'] = isset($data['three_ds_req_auth_method']) ? $data['three_ds_req_auth_method'] : null;

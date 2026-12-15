@@ -227,7 +227,7 @@ class InlineResponse2002 implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['pan'] = isset($data['pan']) ? $data['pan'] : null;
         $this->container['card_brand'] = isset($data['card_brand']) ? $data['card_brand'] : null;

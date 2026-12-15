@@ -182,7 +182,7 @@ class IvrSessionstateBody implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['terminal'] = isset($data['terminal']) ? $data['terminal'] : null;
         $this->container['ivr_provider_id'] = isset($data['ivr_provider_id']) ? $data['ivr_provider_id'] : null;
